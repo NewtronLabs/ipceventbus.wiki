@@ -6,7 +6,8 @@ Here are a set of additional tips that can enhance the use of this library.
 Events can be composed of objects that will be transferred over IPC. To easily facilitate this you can implement the `IObjectIpc` interface. For example:
 
 ```
-public class ExampleObject implements IObjectIpc {
+public class ExampleObject implements IObjectIpc 
+{
 
 }
 ```
