@@ -1,7 +1,5 @@
 # IPC EventBus
 
-Faster than Intents and easier than AIDLs.
-
 IPC EventBus is an Android library for posting events between processes. This library allows the user to send events between processes or between different applications.
 
 ## Extra Features
