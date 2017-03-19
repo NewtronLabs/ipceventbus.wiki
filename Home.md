@@ -6,7 +6,7 @@ IPC EventBus is an Android library for posting events between processes. This li
 
 `ParcelHelper` allows you to pack object instances inside of the events by writing and reading said instances.
 
-```
+```java
 ParcelHelper.getInstance().writeToParcel(dest, flags, object);
 ParcelHelper.getInstance().createFromParcel(parcel, Object.class);
 ```
