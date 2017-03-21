@@ -1,22 +1,27 @@
 The interface `IIpcEventBusConnectionListener` must be implemented to connect one process to another. 
 
 ```java
-public class Listener implements IIpcEventBusConnectionListener {
-
-    public Listener() {
+public class Listener implements IIpcEventBusConnectionListener 
+{
+    public Listener() 
+    {
         String targetApp = "com.packagename";
+
         IIpcEventBusConnector connector =
             ConnectorFactory.getInstance().buildConnector(context, this, targetApp);
+
         connector.startConnection();
     }
 
     @Override
-    public void onConnected(IIpcEventBusConnector connector) {
+    public void onConnected(IIpcEventBusConnector connector) 
+    {
         
     }
 
     @Override
-    public void onDisconnected(IIpcEventBusConnector connector) {
+    public void onDisconnected(IIpcEventBusConnector connector) 
+    {
 
     }
 }
