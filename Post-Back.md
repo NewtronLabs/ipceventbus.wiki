@@ -1,5 +1,3 @@
-# Post Back
-
 After you have connected to another process using the `connector.startConnection()` you may post back directly to that process. 
 
 ```java
